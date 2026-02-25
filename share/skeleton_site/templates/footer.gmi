@@ -1,0 +1,6 @@
+Published %%strftime('%Y-%m-%d', localtime ($timestamp_published))%%, updated %%strftime('%Y-%m-%d', localtime ($timestamp_updated))%%
+
+%%format_categories_gemini ($categories)%%
+
+=> index.gmi Capsule home page
+

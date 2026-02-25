@@ -1,0 +1,11 @@
+---
+title: Math 
+categories: work
+---
+# Math page
+
+This is a page about math
+
+=> img/gateaux1.png A Gateaux differential 
+
+

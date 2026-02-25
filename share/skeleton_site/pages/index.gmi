@@ -1,0 +1,17 @@
+---
+title: Home page
+published: 2024-01-02
+---
+# My home page
+
+This is the home page.
+
+## Subheading
+
+This is a subsection. In this HTML output, *this section is bold*, and _this section is italic_.
+
+## Other pages
+
+=> math.gmi This page is about math.
+=> model_railways.gmi This page is about model railways.
+
